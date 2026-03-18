@@ -1,0 +1,19 @@
+body{
+font-family: Arial ;
+}
+h1{
+background-color: lightblue;
+
+h2{
+color:blue;
+font-weight: bold;
+}
+p2{
+color: darkgreen;
+}
+.important{
+font-weight: bold
+}
+img {
+width: 100px;
+}
